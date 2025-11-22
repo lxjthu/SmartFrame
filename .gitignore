@@ -1,0 +1,11 @@
+# Node/前端常见忽略
+node_modules/
+dist/
+
+# 本地环境与日志
+.env
+*.log
+
+# 编辑器/系统文件
+.vscode/
+Thumbs.db
